@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react"
 import mermaid from "mermaid"
 
-const API_URL = "/api/backend"
+const API_URL = import.meta.env.VITE_API_BASE_URL || "/api/backend"
 const fallbackDiagram = "flowchart LR\nUser-->API\nAPI-->Services\nServices-->Database"
 
 function extractMermaid(text = "") {
